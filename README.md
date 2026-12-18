@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 Robot Diferensial dengan Kamera Top-Down Menghindar Rintangan
+# 🤖 Differential-Drive Robot with Top-Down Camera Obstacle Avoidance
 
 **Arsitektur Sistem Robot Cerdas (RET502) • NIM 4222411022 (Ardiono)**
 
