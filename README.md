@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚤 DT-14 Coast Guard ASV — Autonomous Navigation & Digital Twin
+# 🤖 Robot Diferensial dengan Kamera Top-Down Menghindar Rintangan
 
 **Arsitektur Sistem Robot Cerdas (RET502) • NIM 4222411022 (Ardiono)**
 
